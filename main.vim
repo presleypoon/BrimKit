@@ -1,7 +1,7 @@
 e src\main.rs
 tabnew Cargo.toml
 tabnew README.md
-tabnew LICENCE
+tabnew LICENSE
 tabnew roadmap.md
 tabnew .gitignore
 tabnew main.vim
