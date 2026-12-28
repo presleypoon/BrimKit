@@ -7,9 +7,9 @@
 
 - [x] 0.1pr1 Analyse the original BrimKit (code and actual UI)
 - [x] 0.1pr2 Setup Rust (with `macroquad`)
-- [ ] 0.1pr3 Set up basic app state and screen router (Home, Metronome, Tuner,
+- [x] 0.1pr3 Set up basic app state and screen router (Home, Metronome, Tuner,
 Record, Notes, Score)
-- [ ] 0.1pr4 Build UI features (buttons, sliders)
+- [x] 0.1pr4 Build UI features (buttons)
 
 ### 0.2. Core Audio and Maths
 
