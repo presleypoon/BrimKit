@@ -2,8 +2,17 @@
 //! [README](../../../README.md)  
 //! (c) Presley Poon, 2026
 
+use std::{
+	error::Error,
+	time::Duration,
+};
+
 use crate::Mode::*;
 use util::info;
+use sound::{
+	Note,
+	NoteName::*,
+};
 
 use macroquad::prelude::*;
 
@@ -19,10 +28,12 @@ enum Mode {
 }
 
 #[macroquad::main("Presley's BrimKit")]
-async fn main() {
+async fn main() -> Result<(), Box<dyn Error>> {
 	info!("Program starts");
 	
 	let mut mode: Mode = Mode::default();
+
+	// let (stream, stream_handle) = OutputStream::try_default()?;
 
 	loop {
 		if is_key_down(KeyCode::Escape) {
@@ -35,7 +46,47 @@ async fn main() {
 		next_frame().await
 	}
 
+	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, F).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, G).play(Duration::from_secs_f32(0.5), None)?;
+
+	Note::new(4, G).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, F).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, D).play(Duration::from_secs_f32(0.5), None)?;
+
+	Note::new(4, C).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, C).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, D).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+
+	Note::new(4, E).play(Duration::from_secs_f32(0.75), None)?;
+	Note::new(4, D).play(Duration::from_secs_f32(0.25), None)?;
+	Note::new(4, D).play(Duration::from_secs_f32(1.0), None)?;
+
+
+	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, F).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, G).play(Duration::from_secs_f32(0.5), None)?;
+
+	Note::new(4, G).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, F).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, D).play(Duration::from_secs_f32(0.5), None)?;
+
+	Note::new(4, C).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, C).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, D).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+
+	Note::new(4, D).play(Duration::from_secs_f32(0.75), None)?;
+	Note::new(4, C).play(Duration::from_secs_f32(0.25), None)?;
+	Note::new(4, C).play(Duration::from_secs_f32(1.0), None)?;
+
 	info!("Program ends");
+	Ok(())
 }
 
 fn render(mode: &mut Mode) {

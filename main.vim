@@ -4,5 +4,6 @@ tabnew README.md
 tabnew LICENSE
 tabnew roadmap.md
 tabnew .gitignore
+tabnew .github\workflows\workflow.yml
 tabnew main.vim
 tabnext 1

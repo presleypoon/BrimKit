@@ -1,11 +1,13 @@
 [package]
 name = "brimkit"
-version = "0.1.0"
+version = "0.2.0-pr1"
 edition = "2024"
 
 [dependencies]
+sound = { path = "crates/sound" }
 util = { path = "crates/util" }
 
 macroquad = "0.4.16"
+rodio = "0.20"
 colored = "3.1.1"
 chrono = "0.4.46"
