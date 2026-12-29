@@ -1,5 +1,5 @@
-mod notename;
-pub use notename::*;
+mod note;
+pub use note::*;
 
 use util::info;
 
@@ -10,7 +10,11 @@ use rodio::{
 	OutputStream, OutputStreamHandle, Source, source::SineWave,
 };
 
-pub fn play(freq: f32, dur: Duration, stream_and_handle: Option<(OutputStream, OutputStreamHandle)>) -> Result<(), Box<dyn Error>> {
+pub fn play(
+	freq: f32,
+	dur: Duration,
+	stream_and_handle: Option<(OutputStream, OutputStreamHandle)>
+) -> Result<(), Box<dyn Error>> {
 	info!("Playing {} Hz", freq);
 	let stream_and_handle_is_none: bool = stream_and_handle.is_none();
 	let tone = SineWave::new(freq)

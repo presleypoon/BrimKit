@@ -13,8 +13,7 @@ Record, Notes, Score)
 
 ### 0.2. Core Audio and Maths
 
-- [ ] 0.2pr1 Make `play` with freq or note, time (ms or s) and instrument (piano
-first)
+- [x] 0.2pr1 Make `play` with freq or note, time (ms or s) and instrument
 - [ ] 0.2pr2 Make `audio_to_pitch`
 
 ### 0.3. Feature Vertical Slices
@@ -39,4 +38,10 @@ first)
 - [ ] 0.4pr1 Add touch input support and scale hitboxes for mobile screens
 - [ ] 0.4pr2 Test Android build pipeline
 - [ ] 0.4pr3 Run and verify the compiled `.apk` on either AVD or on phone
-- [ ] 0.4pr4 Verify microphone permissions and audio latency on Andriod
+- [ ] 0.4pr4 Verify microphone permissions and audio latency on Android
+
+## 1. After release
+
+### 1.1 Add web support
+
+- [ ] Compile for WASM and write the frontend for it

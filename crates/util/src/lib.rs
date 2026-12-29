@@ -11,6 +11,7 @@ macro_rules! elapsed {
 
 /// Prints with info syntax
 #[macro_export]
+#[cfg(not(target_os = "android"))]
 macro_rules! info {
 	($($arg:tt)*) => {{
 		use colored::Colorize;
@@ -35,6 +36,7 @@ macro_rules! info {
 
 /// Prints with warning syntax
 #[macro_export]
+#[cfg(not(target_os = "android"))]
 macro_rules! warn {
 	($($arg:tt)*) => {{
 		use colored::Colorize;
@@ -62,23 +64,14 @@ macro_rules! warn {
 
 /// Prints with error syntax
 #[macro_export]
+#[cfg(not(target_os = "android"))]
 macro_rules! error {
 	($($arg:tt)*) => {{
 		use colored::Colorize;
-		use chrono::{
-			Local,
-			Utc,
-			format::{
-				DelayedFormat,
-				strftime::StrftimeItems,
-			},
-		};
-
 		println!(
 			"{}",
 			format!(
-				"[{}] [ERROR {}:{}] {}",
-				Local::now().format("%y%m%d %H%M%S%z"),
+				"[ERROR {}:{}] {}",
 				file!(),
 				line!(),
 				format!($($arg)*)
@@ -86,3 +79,54 @@ macro_rules! error {
 		);
 	}};
 }
+
+// /// Prints with info syntax
+// #[macro_export]
+// #[cfg(target_os = "android")]
+// macro_rules! info {
+// 	($($arg:tt)*) => {{
+// 		use colored::Colorize;
+// 		println!(
+// 			"[INFO {}:{}] {}",
+// 			file!(),
+// 			line!(),
+// 			format!($($arg)*)
+// 		);
+// 	}};
+// }
+
+// /// Prints with warning syntax
+// #[macro_export]
+// #[cfg(target_os = "android")]
+// macro_rules! warn {
+// 	($($arg:tt)*) => {{
+// 		use colored::Colorize;
+// 		println!(
+// 			"{}",
+// 			format!(
+// 				"[WARN {}:{}] {}",
+// 				file!(),
+// 				line!(),
+// 				format!($($arg)*)
+// 			).yellow()
+// 		);
+// 	}};
+// }
+
+// /// Prints with error syntax
+// #[macro_export]
+// #[cfg(target_os = "android")]
+// macro_rules! error {
+// 	($($arg:tt)*) => {{
+// 		use colored::Colorize;
+// 		println!(
+// 			"{}",
+// 			format!(
+// 				"[ERROR {}:{}] {}",
+// 				file!(),
+// 				line!(),
+// 				format!($($arg)*)
+// 			).red()
+// 		);
+// 	}};
+// }

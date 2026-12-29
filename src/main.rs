@@ -46,44 +46,74 @@ async fn main() -> Result<(), Box<dyn Error>> {
 		next_frame().await
 	}
 
-	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, F).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, G).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, F)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, G)
+		.play(Duration::from_secs_f32(0.5), None)?;
 
-	Note::new(4, G).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, F).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, D).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, G)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, F)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, D)
+		.play(Duration::from_secs_f32(0.5), None)?;
 
-	Note::new(4, C).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, C).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, D).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, C)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, C)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, D)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E)
+		.play(Duration::from_secs_f32(0.5), None)?;
 
-	Note::new(4, E).play(Duration::from_secs_f32(0.75), None)?;
-	Note::new(4, D).play(Duration::from_secs_f32(0.25), None)?;
-	Note::new(4, D).play(Duration::from_secs_f32(1.0), None)?;
+	Note::new(4, E)
+		.play(Duration::from_secs_f32(0.75), None)?;
+	Note::new(4, D)
+		.play(Duration::from_secs_f32(0.25), None)?;
+	Note::new(4, D)
+		.play(Duration::from_secs_f32(1.0), None)?;
 
 
-	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, F).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, G).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, F)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, G)
+		.play(Duration::from_secs_f32(0.5), None)?;
 
-	Note::new(4, G).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, F).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, D).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, G)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, F)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, D)
+		.play(Duration::from_secs_f32(0.5), None)?;
 
-	Note::new(4, C).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, C).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, D).play(Duration::from_secs_f32(0.5), None)?;
-	Note::new(4, E).play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, C)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, C)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, D)
+		.play(Duration::from_secs_f32(0.5), None)?;
+	Note::new(4, E)
+		.play(Duration::from_secs_f32(0.5), None)?;
 
-	Note::new(4, D).play(Duration::from_secs_f32(0.75), None)?;
-	Note::new(4, C).play(Duration::from_secs_f32(0.25), None)?;
-	Note::new(4, C).play(Duration::from_secs_f32(1.0), None)?;
+	Note::new(4, D)
+		.play(Duration::from_secs_f32(0.75), None)?;
+	Note::new(4, C)
+		.play(Duration::from_secs_f32(0.25), None)?;
+	Note::new(4, C)
+		.play(Duration::from_secs_f32(1.0), None)?;
 
 	info!("Program ends");
 	Ok(())
@@ -164,12 +194,31 @@ fn render(mode: &mut Mode) {
 	draw_text(format!("{:?}", mode), 10.0, 30.0, 32.0, WHITE);
 }
 
-fn button(pos: Vec2, size: Vec2, def_colour: Color, hover_colour: Color, text: &str, text_colour: Color, hover_text_color: Color) -> bool {
+fn button(
+	pos: Vec2,
+	size: Vec2,
+	def_colour: Color,
+	hover_colour: Color,
+	text: &str,
+	text_colour: Color,
+	hover_text_color: Color
+) -> bool {
 	let mouse_pos: (f32, f32) = mouse_position();
 	let mouse_pos: Vec2 = vec2(mouse_pos.0, mouse_pos.1);
 	let ret: bool = mouse_pos.clamp(pos, pos + size) == mouse_pos;
-	draw_rectangle(pos.x, pos.y, size.x, size.y, if ret { hover_colour } else { def_colour } );
+	draw_rectangle(
+		pos.x,
+		pos.y,
+		size.x,
+		size.y,
+		if ret { hover_colour } else { def_colour }
+	);
 	let centre: TextDimensions = measure_text(text, None, 32, 1.0);
-	draw_text(text,pos.x + size.x / 2.0 - centre.width / 2.0, pos.y + size.y / 2.0 + centre.height / 2.0, 32.0, if ret { hover_text_color } else { text_colour });
+	draw_text(
+		text,pos.x + size.x / 2.0 - centre.width / 2.0,
+		pos.y + size.y / 2.0 + centre.height / 2.0,
+		32.0,
+		if ret { hover_text_color } else { text_colour }
+	);
 	ret && is_mouse_button_down(MouseButton::Left)
 }
